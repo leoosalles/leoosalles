@@ -3,8 +3,8 @@
 - 🤓 My name is **Leonardo Salles de Oliveira**
 - 🤔 Exploring new technologies and developing software solutions.
 - 🎓 Pursuing specialization courses from Meta, IBM, Microsoft, and the University of California.
-- 💼 I’m looking for my first opportunity as a Front-End Developer.
-- 🌱 Learning more about React, TypeScript, APIs and SQL.
+- 💼 I’m looking for my first opportunity as a Software Engineer.
+- 🌱 Learning more about AI, APIs and SQL.
 
 ## Skills
 
