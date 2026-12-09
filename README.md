@@ -117,9 +117,29 @@ A Data Engineering and Big Data project designed for thematic social media analy
 
 ## Education
 
-**Pontifical Catholic University of Goiás (PUC Goiás)**
+**Pontifical Catholic University of Goiás (PUC Goiás)**  
+Undergraduate Technology Degree in Big Data and Artificial Intelligence  
+Oct 2025 – Apr 2028 (Expected)
 
-Undergraduate Technology Degree in Big Data and Artificial Intelligence.
+**Catholic University of Brasília (UCB)**  
+Bachelor's Degree in Software Engineering  
+Oct 2025 – Oct 2029 (Expected)
+
+**DevQuest – Dev em Dobro**  
+University Extension Program in Full-Stack Web Development  
+Sep 2024 – Sep 2025
+
+**Senac University Center**  
+Postgraduate Specialization in Databases and Business Intelligence  
+Apr 2022 – Dec 2023
+
+**UniCEUB – University Center of Brasília**  
+Bachelor's Degree in Communication and Marketing  
+Jan 2008 – Dec 2011
+
+**Massachusetts Bay Community College**  
+Business Administration Studies  
+2006 – 2007
 
 ## Current Focus
 
